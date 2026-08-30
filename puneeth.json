@@ -1,0 +1,238 @@
+{
+  "personal_information": {
+    "name": "Koduru Puneeth Kumar Reddy",
+    "location": "Nellore, India",
+    "email": "2300030998cse2@gmail.com",
+    "phone": "6305452767",
+    "linkedin": "linkedin.com/in/koduru-puneeth-kumar-reddy",
+    "github": "github.com/PuneethReddy03",
+    "education": {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "KL University",
+      "cgpa": 9.14,
+      "start_year": 2023,
+      "expected_graduation_year": 2027
+    }
+  },
+
+  "professional_summary": {
+    "description": "Computer Science and Engineering student specializing in Data Science and Big Data Analytics, with hands-on experience in Python and databases.",
+    "professional_attributes": [
+      "Problem Solving",
+      "Collaboration",
+      "Adaptability"
+    ]
+  },
+
+  "skills": {
+    "programming_languages": [
+      "Python",
+      "C"
+    ],
+
+    "data_science_and_ai": [
+      "Data Science",
+      "Data Analysis",
+      "Data Preprocessing",
+      "Machine Learning",
+      "Natural Language Processing",
+      "Sentiment Analysis",
+      "NLTK",
+      "TextBlob",
+      "Pandas",
+      "Language Detection",
+      "Machine Translation"
+    ],
+
+    "web_development": [
+      "HTML",
+      "CSS",
+      "Django",
+      "Full-Stack Web Development",
+      "Django ORM"
+    ],
+
+    "databases": [
+      "MySQL",
+      "SQLite",
+      "Database Design",
+      "Database Normalization"
+    ],
+
+    "core_computer_science": [
+      "DBMS",
+      "Computer Networks",
+      "Problem Solving"
+    ],
+
+    "tools_and_platforms": [
+      "Git",
+      "GitHub",
+      "Linux",
+      "Docker"
+    ],
+
+    "professional_skills": [
+      "Problem Solving",
+      "Collaboration",
+      "Adaptability",
+      "Data-Driven Decision Making"
+    ]
+  },
+
+  "experience": [
+    {
+      "title": "Data Science Intern",
+      "company": "XYlofy AI",
+      "employment_type": "Internship",
+      "location": "Remote",
+      "start_date": "June 2026",
+      "end_date": "Present",
+      "responsibilities": [
+        "Working on data science projects involving data analysis, preprocessing, and machine learning applications.",
+        "Developing practical skills in problem-solving and data-driven decision making.",
+        "Working on real-world AI solutions."
+      ],
+      "skills_used": [
+        "Data Science",
+        "Data Analysis",
+        "Data Preprocessing",
+        "Machine Learning",
+        "Problem Solving",
+        "Data-Driven Decision Making",
+        "AI"
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "Election Sentiment Analysis System",
+      "date": "March 2026",
+      "category": [
+        "Data Science",
+        "Natural Language Processing",
+        "Sentiment Analysis"
+      ],
+      "technologies": [
+        "Python",
+        "NLTK",
+        "TextBlob",
+        "Pandas"
+      ],
+      "description": "A real-time sentiment analysis system designed to analyze public opinion surrounding elections and trending topics.",
+      "features": [
+        "Real-time public opinion analysis",
+        "Natural language processing",
+        "Text preprocessing",
+        "Multilingual support",
+        "Automatic language detection",
+        "Language translation",
+        "Sentiment classification"
+      ],
+      "nlp_techniques": [
+        "Tokenization",
+        "Stopword Removal",
+        "Stemming",
+        "Lemmatization"
+      ],
+      "sentiment_classes": [
+        "Positive",
+        "Negative",
+        "Neutral"
+      ],
+      "methods": [
+        "TextBlob Polarity Analysis"
+      ],
+      "skills_demonstrated": [
+        "Python",
+        "Natural Language Processing",
+        "NLP Text Preprocessing",
+        "Sentiment Analysis",
+        "Multilingual Processing",
+        "Data Analysis"
+      ]
+    },
+
+    {
+      "name": "Viswakarma Health Hub",
+      "date": "May 2025",
+      "category": [
+        "Full-Stack Development",
+        "Web Application",
+        "Hospital Management System"
+      ],
+      "technologies": [
+        "Python",
+        "Django",
+        "SQLite",
+        "Django ORM"
+      ],
+      "description": "A full-stack Hospital Management System designed to streamline healthcare operations and improve patient-doctor interactions.",
+      "access_control": {
+        "type": "Role-Based Access Control",
+        "roles": [
+          "Admin",
+          "Doctor",
+          "Patient"
+        ]
+      },
+      "features": [
+        "Appointment Scheduling",
+        "Prescription Management",
+        "Medical Record Management",
+        "Doctor Availability Tracking",
+        "Role-Based Access Control"
+      ],
+      "database": {
+        "database": "SQLite",
+        "technology": "Django ORM",
+        "design": [
+          "Normalized Healthcare Database"
+        ]
+      },
+      "skills_demonstrated": [
+        "Python",
+        "Django",
+        "Django ORM",
+        "SQLite",
+        "Full-Stack Development",
+        "Role-Based Access Control",
+        "Database Design",
+        "Database Normalization"
+      ]
+    }
+  ],
+
+  "certifications": [
+    {
+      "name": "NPTEL Certification",
+      "course": "Problem Solving Through Programming in C"
+    },
+    {
+      "name": "Linguaskill English Proficiency Assessment",
+      "issuer": "Cambridge University"
+    }
+  ],
+
+  "education_history": [
+    {
+      "institution": "KL University",
+      "qualification": "B.Tech in Computer Science and Engineering",
+      "cgpa": 9.14,
+      "years": "2023-2027"
+    },
+    {
+      "institution": "Sri Chaitanya Junior College",
+      "qualification": "Intermediate (BiPC)",
+      "marks": 944,
+      "year": 2021
+    },
+    {
+      "institution": "Sri Chaitanya English Medium School",
+      "qualification": "SSC",
+      "cgpa": 9.5,
+      "year": 2019
+    }
+  ]
+}
